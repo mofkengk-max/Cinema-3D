@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D cinema prototype</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="tip" hidden></div>
+  <div id="frame" hidden><span></span></div>
+  <details id="movie" open>
+    <summary></summary>
+    <div id="info"></div>
+  </details>
+  <div id="legend">
+    <span><i style="background:#ffc830"></i>Viewing</span>
+    <span><i style="background:#62b436"></i>Selected</span>
+    <span><i style="background:#a3213a"></i>Available</span>
+    <span><i style="background:#55555f"></i>Booked</span>
+  </div>
+  <div id="bar">
+    <p id="label"></p>
+    <button id="seatBtn" hidden>Seat view</button>
+    <button id="view" hidden>3rd person view</button>
+    <button id="back" hidden>Back to hall</button>
+    <button id="add" hidden></button>
+    <p id="cart"></p>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
